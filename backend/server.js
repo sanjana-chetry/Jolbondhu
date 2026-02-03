@@ -12,6 +12,18 @@ const middlewares = jsonServer.defaults();
 const PORT = process.env.PORT || 3001;
 const REPORT_LIMIT = 10;
 const BACKUP_FILE = path.join(__dirname, 'report_backup.json');
+const DB_FILE = path.join(__dirname, 'db.json');
+const TEMPLATE_FILE = path.join(__dirname, 'db.template.json');
+
+// Initialize db.json if missing (Deployment Support)
+if (!fs.existsSync(DB_FILE) && fs.existsSync(TEMPLATE_FILE)) {
+    console.log('Initializing db.json from template...');
+    fs.copyFileSync(TEMPLATE_FILE, DB_FILE);
+}
+
+// Enable CORS explicitly
+const cors = require('cors');
+server.use(cors());
 
 // Automated cleanup function for old reports
 const cleanupOldReports = async () => {

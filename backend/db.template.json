@@ -1,0 +1,49 @@
+﻿{
+  "basins": [
+    {
+      "id": "jalukbari",
+      "name": "Jalukbari (Main)",
+      "nameAssamese": "জালুকবাৰী (মুখ্য)",
+      "location": "Guwahati, Kamrup",
+      "riskLevel": "High",
+      "rainfall": 45.2,
+      "riverLevel": "48.2",
+      "coords": [
+        26.1445,
+        91.6616
+      ],
+      "polygon": [
+        [
+          26.15,
+          91.655
+        ],
+        [
+          26.152,
+          91.665
+        ],
+        [
+          26.148,
+          91.672
+        ],
+        [
+          26.14,
+          91.67
+        ],
+        [
+          26.138,
+          91.66
+        ],
+        [
+          26.142,
+          91.653
+        ]
+      ],
+      "rainfallData": []
+    }
+  ],
+  "reports": [],
+  "alerts": [],
+  "broadcasts": [],
+  "notification_users": [],
+  "waterLevels": []
+}
